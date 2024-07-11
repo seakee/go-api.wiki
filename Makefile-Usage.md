@@ -1,8 +1,8 @@
-This document explains how to use the `Makefile` provided in the `dockmon` project. The `Makefile` contains various targets to help you manage the build, run, and deployment processes of the application.
+This document explains how to use the `Makefile` provided in the `go-api` project. The `Makefile` contains various targets to help you manage the build, run, and deployment processes of the application.
 
 ## Variables
 
-- `APP_NAME`: The name of the application. Default is `dockmon`.
+- `APP_NAME`: The name of the application. Default is `go-api`.
 - `TZ`: The timezone for the Docker container. Default is `Asia/Shanghai`.
 - `IMAGE_NAME`: The name of the Docker image. Default is `$(APP_NAME):latest`.
 - `CONFIG_DIR`: The directory for configuration files. Default is `$(shell pwd)/bin/configs`.
